@@ -63,7 +63,7 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A3: _name of the exercise_
+### Exercise A3: _03 3D building in Blender_
 
 **Result**
 
@@ -74,9 +74,9 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I tried several modelling tools in Blender as per Tutorial, including Subdivide, Loop cuts, Inset, extrude and bevel. I also followed the tutorial on how to create new material and assigned it to the faces. After that, I applied what I learnt onto the new building that I built from the last section. First, I add height to the original 2D new building to transform it to a 3D buildings with 4 floors for 4m each. By following the tutorial, I also extrude certain parts of the model to create some parts of building that are higher than others. I removed bottom floor  that need water to pass through using Extrude tool with "Dissolve Orthogonal Edges" option enabled. Then, I delted some unecesssary faces and merged the double vertices. Then, I created and assgined the materials, includes wall, frame, glass, steel. Then, I added the entrance with new cube meshes._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I abit struggled with the created the "windows" and the entrance. For the windows part, I did not know how to left the left and right space for the big windows as if I subdivided, the space will be divided into same size. I asked ChatGPT and it suggested to use knife tool to cut by myself. Futhermore, I am having difficulty to build the entrance and put the elemnts together, it always having offset regardless from XYZ direction. I am not sure whether tehre are better way, but I tried to adjusted them for a long time and just make them look attached to each others.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
