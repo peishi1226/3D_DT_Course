@@ -49,16 +49,17 @@ _Optional: link to an output file or online result._
 
 **Result**
 
-![Exercise A2 result](figures/track-a/a2_result.png)
+![Exercise A2 result](figures/track-a/a2_result1.png)
+![Exercise A2 result](figures/track-a/a2_result2.png)
 
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _Another software-QGIS is used here. As I already have one on my laptop, no installation is needed here. On QGIS, I imported OSM as basemap and created a new building one a location in the campus as per instructed in the tutorial. A polygon is created and assigned with RD New coordinate system. With the reference to Carré building, another polygon as water were added in the middle of the previous polygon (building) by using the Buffer tool. The Building layer was the cut out by overlay with new water polygon (buffered layer) using Difference tool. Using Editing tool on Water layer to connect it to the nearby water network. Both Water and Building layers are then exported to shapefiles to be imported in Blender. As the Water layer has 2 polygons that might have unconnected vertices, merge in Blender is needed using "By Distance" option. As the building and water layers still within the same mesh and water should no be part of the building, the water surface was removed from the building mesh and only preserving the edges. Now, the building layer only has edges, hence, I connected the outer and inner ring to form 6 faces. Finally, I used Knife project tool to cut the Building polygon to build new edges where water could pass through the building. OSM basemap screenshot that exported from QGIS had been imported to Blender and aligned with the building and water layers accordingly. ._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _The only part I struggled abit is just the Knife Project part, as I am confused on what is expected later. But, I think, as long as there are edges on the Building layers that connected the water layer from inside the building to outside, it should be the correct one._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
