@@ -2,7 +2,7 @@
 
 ### LIST OF EXERCISES
 
-**Student name:** _your name_
+**Student name:** Pei Shi Tan
 **Date:** _submission date_
 
 The exercises count for 5% of the final grade (results 2% + reflection 3%). Completing the other track as well gives a bonus of +2%.
