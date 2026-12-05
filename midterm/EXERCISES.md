@@ -37,9 +37,9 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Introduction to different data source like AHN and 3DBAG and new software, like TerreSculptor and Blender. After getting the AHN GeoTiff file (which contains original elevation  of the AOI, _
+  _Introduction to different data source like AHN and 3DBAG and new software, like TerreSculptor and Blender. After getting the AHN GeoTiff file (which contains original elevation of a larger area, 5x6.25km) of the AOI, I imported it to TerreSculptor to adjust the dimensions and crop to the AOI - the campus._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _The tutorial is very clear and easy to follow. However, I find abit difficult to understand the rationale of some values changed suggested in the tutorial especiallty for those in Step 4. I asked ChatGPT to explain further. For example, TerreSculptor seems like acts differently on the coordinate axes from what I usually known, which it treats Y-axis as vertical dimension instead of Z-axis. Furthermore, this tutorial able to guide me to explore the data deeply, instead of just guiding me on what to click. From here, I could understand more the importance to take note on the pixel size (0.5x0.5m), pixel dimensions (10,000 x 12,500) and map sheet size (5.6.25km) and how to adjust in TerreSculptor. However, I still do not sure why the terrain needs to further scaled to 2m.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
