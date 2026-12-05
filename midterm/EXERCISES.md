@@ -67,7 +67,7 @@ _Optional: link to an output file or online result._
 
 **Result**
 
-![Exercise A3 result](figures/track-a/a3_result.png)
+![Exercise A3 result](figures/track-a/a3_result1.png)
 
 _Optional: link to an output file or online result._
 
