@@ -37,7 +37,7 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _Introduction to different data source like AHN and 3DBAG and new software, like TerreSculptor and Blender. After getting the AHN GeoTiff file (which contains original elevation  of the AOI, _
 - **What did you struggle with, and how did you solve it?**
   _Your answer here._
 - **How useful is it for your own digital twin? Will you use it in your final?**
