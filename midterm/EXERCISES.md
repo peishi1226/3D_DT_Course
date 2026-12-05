@@ -26,7 +26,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Track A – no programming
 
-### Exercise A1: _name of the exercise_
+### Exercise A1: _01 Visualizing existing data_
 
 **Result**
 
@@ -44,7 +44,7 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A2: _name of the exercise_
+### Exercise A2: _02 QGIS to Blender_
 
 **Result**
 
