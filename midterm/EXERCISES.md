@@ -130,7 +130,7 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: _Using Twinmotion to Visualise Data_
 
 **Result**
 
