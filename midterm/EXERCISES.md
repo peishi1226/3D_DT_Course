@@ -80,20 +80,36 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: _**Creating a 3D road network from OSM data**_
 
 **Result**
 
-![Exercise A4 result](figures/track-a/a4_result.png)
+![Exercise A4 result](figures/track-a/a4_result1.png)
 
 _Optional: link to an output file or online result._
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _In this exercise, I created a 3D road network from OSM data. First, I drew a polygon boundary to cover the campus area. After installing the QuickOSM plugin, using it to extract the OSM data to vector files within the polygon boundary. As we only interest on road network, field calculator was applied to extract only "bicycle_parking" and "parking" from the landuse (polygon) layer from OSM extracted. As the converted OSM lines extracted all the lines that "intersect" the polygon boundary, so some lines extended out of the polygon, hence, clipping was done so the line could clip within the boundary. Then, removed some fields to export to shapefile so it could accomodate with the new format. After that, applied buffer to different road networks and exported to new shapefile to be imported to Blender. In Blender, using extrude to convert the 2D road netowrk to 3D. Then, applied Smart UV Project and Recalculate Outside and export to FBX file for next step. ._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _The exported OSM road network line layer has very messy attributes. It is hard to screen them and to define what to preserve and to aggregate them to useful information. I used ChatGPT to help me on this._
+  Road type	Features	Road width (m)	Buffer distance (m)
+Primary	21	3.25–13.00	1.625–6.50
+Primary link	1	3.50	1.75
+Tertiary	7	6.50	3.25
+Residential	43	3.50–6.00	1.75–3.00
+Unclassified	63	3.50–5.00	1.75–2.50
+Living street	3	4.50	2.25
+Service	174	2.50–5.00	1.25–2.50
+Busway	5	3.50–6.50	1.75–3.25
+Cycleway	70	1.50–3.00	0.75–1.50
+Footway	161	1.80–3.00	0.90–1.50
+Pedestrian	35	3.00	1.50
+Path	243	1.00–1.50	0.50–0.75
+Track	30	3.00	1.50
+Steps	27	2.00	1.00
+Total	883		
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
