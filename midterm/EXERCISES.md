@@ -141,9 +141,9 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I downloaded and installed Twinmotion. Imported landscape, road network model, existing buildings and new building into Twinmotion. Tried to fix the position and scale of each of the elements. Applied some materials to road, existing buildings and also the glass of windows for the new buildings. Added some objects like trees, humans, bicycle sign around the new buildings. Set the scene to be added to the video and exported it out._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I think my computer CPU/GPU is limited, the software crashed several times while working on it. I tried to close most of the software that running and only have the Twinmotion opened and it is abit smoother, and I could not set high resolution while working on it.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
