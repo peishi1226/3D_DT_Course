@@ -95,21 +95,26 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _The exported OSM road network line layer has very messy attributes. It is hard to screen them and to define what to preserve and to aggregate them to useful information. I used ChatGPT to help me on this._
   Road type	Features	Road width (m)	Buffer distance (m)
-Primary	21	3.25–13.00	1.625–6.50
-Primary link	1	3.50	1.75
-Tertiary	7	6.50	3.25
-Residential	43	3.50–6.00	1.75–3.00
-Unclassified	63	3.50–5.00	1.75–2.50
-Living street	3	4.50	2.25
-Service	174	2.50–5.00	1.25–2.50
-Busway	5	3.50–6.50	1.75–3.25
-Cycleway	70	1.50–3.00	0.75–1.50
-Footway	161	1.80–3.00	0.90–1.50
-Pedestrian	35	3.00	1.50
-Path	243	1.00–1.50	0.50–0.75
-Track	30	3.00	1.50
-Steps	27	2.00	1.00
-Total	883		
+
+### Road Network Classification and Buffer Distances
+
+| Road type | Features | Road width (m) | Buffer distance (m) |
+|---|---:|---:|---:|
+| Primary | 21 | 3.25–13.00 | 1.625–6.50 |
+| Primary link | 1 | 3.50 | 1.75 |
+| Tertiary | 7 | 6.50 | 3.25 |
+| Residential | 43 | 3.50–6.00 | 1.75–3.00 |
+| Unclassified | 63 | 3.50–5.00 | 1.75–2.50 |
+| Living street | 3 | 4.50 | 2.25 |
+| Service | 174 | 2.50–5.00 | 1.25–2.50 |
+| Busway | 5 | 3.50–6.50 | 1.75–3.25 |
+| Cycleway | 70 | 1.50–3.00 | 0.75–1.50 |
+| Footway | 161 | 1.80–3.00 | 0.90–1.50 |
+| Pedestrian | 35 | 3.00 | 1.50 |
+| Path | 243 | 1.00–1.50 | 0.50–0.75 |
+| Track | 30 | 3.00 | 1.50 |
+| Steps | 27 | 2.00 | 1.00 |
+| **Total** | **883** | — | — |	
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
