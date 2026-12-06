@@ -26,7 +26,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Track A – no programming
 
-### Exercise A1: _01 Visualizing existing data_
+### Exercise A1: _Visualizing existing data from AHN and 3DBAG_
 
 **Result**
 
@@ -45,7 +45,7 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A2: _02 QGIS to Blender_
+### Exercise A2: _Making a 2D building plot in QGIS and exporting it to Blender_
 
 **Result**
 
@@ -63,7 +63,7 @@ _Optional: link to an output file or online result._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A3: _03 3D building in Blender_
+### Exercise A3: _Creating a 3D building in Blender_
 
 **Result**
 
@@ -85,6 +85,7 @@ _Optional: link to an output file or online result._
 **Result**
 
 ![Exercise A4 result](figures/track-a/a4_result1.png)
+![Exercise A4 result](figures/track-a/a4_result2.png)
 
 _Optional: link to an output file or online result._
 
