@@ -93,11 +93,9 @@ _Optional: link to an output file or online result._
 - **What did you do?**
   _In this exercise, I created a 3D road network from OSM data. First, I drew a polygon boundary to cover the campus area. After installing the QuickOSM plugin, using it to extract the OSM data to vector files within the polygon boundary. As we only interest on road network, field calculator was applied to extract only "bicycle_parking" and "parking" from the landuse (polygon) layer from OSM extracted. As the converted OSM lines extracted all the lines that "intersect" the polygon boundary, so some lines extended out of the polygon, hence, clipping was done so the line could clip within the boundary. Then, removed some fields to export to shapefile so it could accomodate with the new format. After that, applied buffer to different road networks and exported to new shapefile to be imported to Blender. In Blender, using extrude to convert the 2D road netowrk to 3D. Then, applied Smart UV Project and Recalculate Outside and export to FBX file for next step. ._
 - **What did you struggle with, and how did you solve it?**
-  _The exported OSM road network line layer has very messy attributes. It is hard to screen them and to define what to preserve and to aggregate them to useful information. I used ChatGPT to help me on this._
-  Road type	Features	Road width (m)	Buffer distance (m)
+  _The exported OSM road network line layer has very messy attributes. It is hard to screen them and to define what to preserve and to aggregate them to useful information. I used ChatGPT to help me on this. As only 14 attribuets provided with the width values, the rest of the road assigned with buffer distance half of the total road width. Then, the result was then further classified to 6 different class for 3D modelling._
 
 ### Road Network Classification and Buffer Distances
-
 | Road type | Features | Road width (m) | Buffer distance (m) |
 |---|---:|---:|---:|
 | Primary | 21 | 3.25–13.00 | 1.625–6.50 |
@@ -115,6 +113,19 @@ _Optional: link to an output file or online result._
 | Track | 30 | 3.00 | 1.50 |
 | Steps | 27 | 2.00 | 1.00 |
 | **Total** | **883** | — | — |	
+
+### Road Network Classification for 3D Modelling
+| Suggested layer | Highway values | Features |
+|---|---|---:|
+| MotorRoad | `primary`, `primary_link`, `tertiary`, `residential`, `unclassified`, `living_street`, `busway` | 143 |
+| ServiceRoad | `service` | 174 |
+| Cycleway | `cycleway` | 70 |
+| Walkway | `footway`, `pedestrian`, `path` | 439 |
+| Track | `track` | 30 |
+| Stairs | `steps` | 27 |
+| **Total** | | **883** |
+
+
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
