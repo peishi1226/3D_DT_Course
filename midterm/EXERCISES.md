@@ -155,8 +155,8 @@ _Optional: link to an output file or online result._
 
 **Result**
 
-![Exercise B1 result](midterm/figures/track-b/08b/08_3D_view.png)
-![Exercise B1 result](midterm/figures/track-b/08b/08_Layout.png)
+![Exercise B1 result](figures/track-b/08b/08_3D_view.png)
+![Exercise B1 result](figures/track-b/08b/08_Layout.png)
 
 _Optional: [midterm/figures/track-b/08b](https://github.com/peishi1226/3D_DT_Course/tree/da8e268ee0c144953db28470d2ed67310e140488/midterm/figures/track-b/08b)._
 
