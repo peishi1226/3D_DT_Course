@@ -163,9 +163,9 @@ _Optional: [midterm/figures/track-b/08b](https://github.com/peishi1226/3D_DT_Cou
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I built a small digital twin of Twekkelerveld (Enschede) from open data only, using Python scripts and QGIS. I defined the neighbourhood from the CBS register, joined BAG buildings with 3D BAG heights on pand_id (87.5% matched), modelled gas, electricity and rooftop PV demand per building (1.84 million m³ gas, 12.7 GWh/yr PV potential), derived an 8.5% tree canopy from AHN laser data, and computed distances to bus stops and charging points from OpenStreetMap. Finally, I combined everything into one building table with a provenance class for every column, an opportunity score, a print layout and a 3D view. As an extra, I compared straight-line and network walking distances to bus stops with OSMnx.._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _My first walking-distance run gave detours of up to 20×. Checking the OSM map showed that OSMnx's "walk" network leaves out shared foot/cycle paths. With all paths included, the worst detour dropped to about 6× and the buildings outside 400 m fell from 214 to 50. This taught me that a network distance is only as good as the OSM tagging behind it.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
