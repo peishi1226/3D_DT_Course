@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "boundary",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "buurtcode": "BU01530301", "buurtnaam": "Twekkelerveld", "wijkcode": "WK015303", "gemeentecode": "GM0153", "gemeentenaam": "Enschede", "aantal_inwoners": 4210, "aantal_huishoudens": 2385, "woningvoorraad": 2351, "gemiddeld_aardgasverbruik": 770, "gemiddelde_elektriciteitslevering": 2060, "gemiddelde_elektriciteitsteruglevering": 340, "percentage_woningen_met_zonnestroom": 19, "percentage_aardgaswoningen": 95, "percentage_woningen_met_stadsverwarming": null, "percentage_huurwoningen": 81, "oppervlakte_land_in_ha": 85, "meest_voorkomende_postcode": "7521", "treinstation_gemiddelde_afstand_in_km": 1.5, "grote_supermarkt_gemiddelde_afstand_in_km": 0.5, "basisonderwijs_gemiddelde_afstand_in_km": 0.4 }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 6.854430301126609, 52.234113896200697 ], [ 6.856481959382482, 52.235502944357407 ], [ 6.859238830031215, 52.23443821123842 ], [ 6.866077100611794, 52.231799112173952 ], [ 6.864401033024347, 52.23015473574695 ], [ 6.863569716312772, 52.230393261151569 ], [ 6.86192911276406, 52.228550404807301 ], [ 6.861115692132942, 52.228694415441161 ], [ 6.860140917257531, 52.227298250532314 ], [ 6.859745608922419, 52.226631251194831 ], [ 6.85967818438491, 52.226263854171108 ], [ 6.858576618722436, 52.2250404734935 ], [ 6.844628431495707, 52.23383856461114 ], [ 6.845390034217895, 52.234304880368079 ], [ 6.849705099082062, 52.236218073848626 ], [ 6.854430301126609, 52.234113896200697 ] ] ] ] } }
+]
+}
