@@ -157,7 +157,7 @@ _Optional: link to an output file or online result._
 
 ![Exercise B1 result](figures/track-b/b1_result.png)
 
-_Optional: link to your code, an output file or an online result._
+_Optional: midterm/figures/track-b/08b._
 
 **Reflection**
 
