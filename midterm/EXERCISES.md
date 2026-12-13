@@ -181,8 +181,8 @@ _Optional: link to your code, an output file or an online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _I built a small sensor-driven digital twin of a measurement location in Enschede. First I set up a project folder with an isolated Python virtual environment (.venv) and installed FastAPI, Uvicorn and HTTPX. Then I explored the RIVM Samen Meten API, which follows the OGC SensorThings model. I learned how a Thing (the measurement box SMC_19460, ID 12324) relates to its Datastreams (temperature, ID 55965) and its Observations (individual timestamped readings). I used query parameters such as $expand, $top and $orderby to get the latest reading. I built a FastAPI backend that fetches the newest observation and serves it through an /api/twin endpoint, plus a web dashboard with a Leaflet map that refreshes the data. Finally, I connected the same app to a different sensor (OHN_tw-5004, Thing 12337, Datastream 56014) by changing only config.json.._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _I think the instructions are quite clear and easy to follow. But it still need me sometimes to understand the scripts and what information to put onto the files.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _Very useful. I will use it in my final. ShadeTwin Enschede has a live temperature layer that compares measured street temperatures with modelled shade. It uses the same RIVM SensorThings API from this exercise. I'll reuse the approach of choosing sensors through a config file and flagging readings that are out of date. One limitation: these are outdoor air-temperature sensors, so the comparison is a plausibility check, not a strict validation of shade on the sidewalk._
