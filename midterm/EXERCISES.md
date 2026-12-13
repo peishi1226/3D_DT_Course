@@ -174,6 +174,7 @@ _Optional: [midterm/figures/track-b/08b](https://github.com/peishi1226/3D_DT_Cou
 **Result**
 
 ![Exercise B2 result](figures/track-b/09_result.png)
+![Exercise B2 result](figures/track-b/09_resultb.png)
 
 _Optional: link to your code, an output file or an online result._
 
