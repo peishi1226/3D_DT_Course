@@ -172,7 +172,8 @@ _Optional: midterm/figures/track-b/08b._
 
 **Result**
 
-![Exercise B2 result](figures/track-b/b2_result.png)
+![Exercise B2 result](midterm/figures/track-b/08b/08_3D view.png)
+![Exercise B2 result](midterm/figures/track-b/08b/08_Layout.png)
 
 _Optional: link to your code, an output file or an online result._
 
