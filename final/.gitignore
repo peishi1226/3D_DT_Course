@@ -1,0 +1,8 @@
+data/raw/
+*.tif
+*.laz
+*.npy
+*.vrt
+__pycache__/
+.ipynb_checkpoints/
+test_db.py

@@ -1,7 +1,12 @@
-# Data Sources
+# Data sources
 
-List every dataset you used, including data stored in this repository. Keep original files in `raw/` and anything you changed in `processed/`. If a dataset is too large or cannot be shared, link to it here instead.
+| Dataset | Source | Version / date | Licence | Downloaded | Notes |
+|---|---|---|---|---|---|
+| BGT wegdeel, begroeidterreindeel | PDOK OGC API – Features | | CC0 | | scripted |
+| 3DBAG (lod13_2d) | 3dbag.nl | | CC BY 4.0 | | tiles: |
+| AHN DSM / DTM 0.5 m | ahn.nl | AHN? flight period: | CC0 | | not in Git (size) |
+| OpenStreetMap | Overpass via osmnx | | ODbL | | scripted |
+| KNMI hourly, Twenthe (290) | KNMI | | CC BY 4.0 | | |
+| RIVM Samen Meten | SensorThings API | live | open | | queried live |
 
-| Dataset | Description | Provider | Open source or proprietary | License | Link or location | Date accessed |
-| --- | --- | --- | --- | --- | --- | --- |
-| _Dataset_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _URL or `raw/filename`_ | _YYYY-MM-DD_ |
+Height columns used from 3DBAG: roof = …, ground = …

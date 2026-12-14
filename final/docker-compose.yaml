@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: shadetwin
+      POSTGRES_PASSWORD: shadetwin
+    ports: ['5433:5432']
+    volumes: ['pgdata:/var/lib/postgresql/data']
+  pygeoapi:
+    image: geopython/pygeoapi:latest
+    ports: ['5000:80']
+    volumes:
+      - ./pygeoapi/config.yml:/pygeoapi/local.config.yml
+      - ./shadetwin:/opt/shadetwin/shadetwin   # needed in Step 12
+    environment:
+      PYTHONPATH: /opt/shadetwin
+    depends_on: [db]
+volumes:
+  pgdata: {}
