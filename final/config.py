@@ -16,7 +16,7 @@ DAY = '2026-07-21'       # reference hot day
 LAT, LON = 52.219, 6.894 # Enschede centre, for the sun position
 
 # 3DBAG height columns – confirm the names in Step 2 and change them here if needed
-ROOF_COL = 'b3_h_dak_70p'
+ROOF_COL = 'b3_h_70p'
 GROUND_COL = 'b3_h_maaiveld'
 
 _aoi_file = PROC / 'aoi.geojson'
