@@ -105,7 +105,7 @@ Indicators are derived backwards from the question (Cárdenas-León et al., 2026
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
-| BGT wegdeel, begroeid terreindeel | Analysis units; green areas | Yes | Open, CC0; share: yes | https://api.pdok.nl/lv/bgt/ogc/v1 | OGC API – Features, bbox query; current versions only |
+| BGT wegdeel (road segment), begroeid terreindeel (vegetated land area) | Analysis units; green areas | Yes | Open, CC0; share: yes | https://api.pdok.nl/lv/bgt/ogc/v1 | OGC API – Features, bbox query; current versions only |
 | 3DBAG (`lod13_2d`) | Footprints, LoD1.3 heights | Yes | Open, CC BY 4.0; share: subset with attribution | https://3dbag.nl | GeoPackage tiles, clipped by script |
 | AHN6 DSM, DTM 0.5 m, classified point cloud | Ground, trees, building class, updating 3DBAG | Yes (flown March 2025; AHN5 does not cover Enschede) | Open, CC0; share: derived layers, raw data linked | https://www.ahn.nl | GeoTIFF and LAZ tiles, rasterio and PDAL |
 | OpenStreetMap | Pedestrian importance | Yes | Open, ODbL; share: with attribution | https://www.openstreetmap.org | Overpass API via osmnx |
