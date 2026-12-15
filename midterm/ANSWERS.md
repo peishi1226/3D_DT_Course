@@ -204,7 +204,7 @@ Officers explore the 3D centre, select hotspots, inspect indicators and surface 
 | 3 | 5–11 Jan | Compare summer 2026 sensors with KNMI; improve analytical and viewer geometry consistency. | Temperature analysis and refined prototypes |
 | 4 | 12–18 Jan | Test reproducibility, API and viewer; add tree scenarios if time permits. | Release candidate and technical documentation |
 | 5 | 19–22 Jan | Consolidate verification results; prepare slides, demonstration and video. | Presentation and video (22 Jan) |
-| 6 | 23–29 Jan | Presentation and video (22 Jan) | Tag v1.0 and final submission |
+| 6 | 23–29 Jan | Complete final answer sheet, data documentation, reflection and AI-use section. | Tag v1.0 and final submission |
 
 | Risk | Fallback |
 | --- | --- |
@@ -214,7 +214,7 @@ Officers explore the 3D centre, select hotspots, inspect indicators and surface 
 | Analytical DSM differs from 3D viewer geometry | Prioritise analytical results and explicitly distinguish illustrative viewer shadows from calculated shade indicators. |
 | Priority ranking sensitive to heuristic parameters | Test alternative weights and thresholds; emphasise candidate groups and hotspots rather than exact ranks. |
 
-(Words: 2497)
+(Words: 2503)
 
 ## References
 
