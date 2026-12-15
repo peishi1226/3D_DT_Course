@@ -22,6 +22,7 @@
 | How are outcomes measured? | Data-quality indicators (validity, completeness, height accuracy) in the 3DBAG quality dashboard. |
 
 ![LoD Reference](midterm/figures/LoD.jpg)
+
 _Reference: Biljecki et al., 2016._
 
 ### Example 2: Klimaateffectatlas – heat maps
