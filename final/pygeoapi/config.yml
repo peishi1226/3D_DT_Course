@@ -1,0 +1,100 @@
+server:
+  bind: {host: 0.0.0.0, port: 80}
+  url: http://localhost:5000
+  mimetype: application/json; charset=UTF-8
+  encoding: utf-8
+  language: en-US
+  cors: true
+  limits: {default_items: 100, max_items: 10000}
+  map:
+    url: https://tile.openstreetmap.org/{z}/{x}/{y}.png
+    attribution: '&copy; OpenStreetMap contributors'
+
+logging:
+  level: ERROR
+
+metadata:
+  identification:
+    title: ShadeTwin Enschede
+    description: Sidewalk shade indicators for heat-resilient street planning
+    keywords: [shade, heat, digital twin, Enschede]
+    terms_of_service: https://creativecommons.org/licenses/by/4.0/
+    url: https://github.com/peishi1226/3D_DT_Course
+  license:
+    name: CC-BY 4.0
+    url: https://creativecommons.org/licenses/by/4.0/
+  provider:
+    name: Pei Shi Tan
+    url: https://github.com/peishi1226/3D_DT_Course
+  contact:
+    name: Pei Shi Tan
+    email: peishi1226@gmail.com
+
+resources:
+  sidewalk_shade:
+    type: collection
+    title: Sidewalk shade, 21 July, 12:00-18:00
+    description: S15, shade-hours, canopy cover, pedestrian importance and priority per segment
+    keywords: [shade, sidewalk]
+    extents:
+      spatial:
+        bbox: [6.88, 52.215, 6.90, 52.225]
+        crs: http://www.opengis.net/def/crs/OGC/1.3/CRS84
+    providers:
+      - type: feature
+        name: PostgreSQL
+        data: {host: db, port: 5432, dbname: shadetwin, user: postgres, password: shadetwin, search_path: [public]}
+        id_field: seg_id
+        table: sidewalk_shade
+        geom_field: geom
+
+  hotspots:
+    type: collection
+    title: Shade hotspots (PS >= 0.9)
+    description: Groups of neighbouring unshaded cells on important pedestrian routes
+    keywords: [shade, hotspot]
+    extents:
+      spatial:
+        bbox: [6.88, 52.215, 6.90, 52.225]
+        crs: http://www.opengis.net/def/crs/OGC/1.3/CRS84
+    providers:
+      - type: feature
+        name: PostgreSQL
+        data: {host: db, port: 5432, dbname: shadetwin, user: postgres, password: shadetwin, search_path: [public]}
+        id_field: hotspot_id
+        table: hotspots
+        geom_field: geom
+
+  buildings:
+    type: collection
+    title: Buildings (3DBAG LoD1.3, corrected with AHN6)
+    description: Building parts with height above ground (h_rel) for 3D extrusion
+    keywords: [buildings]
+    extents:
+      spatial:
+        bbox: [6.88, 52.215, 6.90, 52.225]
+        crs: http://www.opengis.net/def/crs/OGC/1.3/CRS84
+    providers:
+      - type: feature
+        name: PostgreSQL
+        data: {host: db, port: 5432, dbname: shadetwin, user: postgres, password: shadetwin, search_path: [public]}
+        id_field: id
+        table: buildings_web
+        geom_field: geom
+
+  trees:
+    type: collection
+    title: Tree crowns (AHN6)
+    description: Crown polygons with height h
+    keywords: [trees]
+    extents:
+      spatial:
+        bbox: [6.88, 52.215, 6.90, 52.225]
+        crs: http://www.opengis.net/def/crs/OGC/1.3/CRS84
+    providers:
+      - type: feature
+        name: PostgreSQL
+        data: {host: db, port: 5432, dbname: shadetwin, user: postgres, password: shadetwin, search_path: [public]}
+        id_field: id
+        table: trees_web
+        geom_field: geom
