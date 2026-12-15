@@ -116,8 +116,6 @@ Indicators are derived backwards from the question (Cárdenas-León et al., 2026
 | Klimaateffectatlas shade map | Validation | Yes | Open service; share: no | https://www.klimaateffectatlas.nl | WMS in QGIS |
 | Municipal tree register | Exact trees | Unclear: not found as open data | Unknown | Gemeente Enschede | Request; **fallback: AHN6 trees** |
 
-**Intellectual property.** All core data is open, so code and derived results can be public. Large raw AHN tiles are listed with version and download date in `final/data/README.md` instead of uploaded.
-
 ## 3. Process and Analysis
 
 ### 3.1 How can the data interact with each other?
