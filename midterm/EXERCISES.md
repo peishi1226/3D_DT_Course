@@ -43,7 +43,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _The tutorial is very clear and easy to follow. However, I find abit difficult to understand the rationale of some values changed suggested in the tutorial especially for those in Step 4. I asked ChatGPT to explain further. For example, TerreSculptor seems like acts differently on the coordinate axes from what I usually known, which it treats Y-axis as vertical dimension instead of Z-axis. Furthermore, this tutorial able to guide me to explore the data deeply, instead of just guiding me on what to click. From here, I could understand more the importance to take note on the pixel size (0.5x0.5m), pixel dimensions (10,000 x 12,500) and map sheet size (5.6.25km) and how to adjust in TerreSculptor. However, I still do not sure why the terrain needs to further scaled to 2m.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _I am not using this. I am just doing for practising and elarning new things._
+  _Although I will not use TerreSculptor or Blender in my final digital twin, this exercise helped me understand the relationship between terrain resolution, spatial extent, elevation and 3D building geometry. This knowledge is directly relevant to integrating AHN and 3DBAG for shadow simulation in my final project._
 
 ### Exercise A2: _Making a 2D building plot in QGIS and exporting it to Blender_
 
@@ -61,7 +61,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _The only part I struggled abit is just the Knife Project part, as I am confused on what is expected later. But, I think, as long as there are edges on the Building layers that connected the water layer from inside the building to outside, it should be the correct one._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _I am not using this. I am just doing for practising and elarning new things._
+  _I will not directly reuse the Blender workflow, but this exercise improved my understanding of polygon topology, geometry editing and spatial alignment when transferring data between GIS and 3D environments. These concepts are useful for preparing valid building and pedestrian geometries in my digital twin._
 
 ### Exercise A3: _Creating a 3D building in Blender_
 
@@ -78,7 +78,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _I abit struggled with the created the "windows" and the entrance. For the windows part, I did not know how to left the left and right space for the big windows as if I subdivided, the space will be divided into same size. I asked ChatGPT and it suggested to use knife tool to cut by myself. Futhermore, I am having difficulty to build the entrance and put the elemnts together, it always having offset regardless from XYZ direction. I am not sure whether tehre are better way, but I tried to adjusted them for a long time and just make them look attached to each others.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _I am not using this. I am just doing for practising and elarning new things._
+  _This exercise helped me understand the effort required to create detailed 3D building models. For my digital twin, building footprints and heights are more important than façade details because the main objective is ground-level shade analysis. Therefore, I will use existing LoD1.3 building data rather than manually constructing detailed models in Blender._
 
 ### Exercise A4: _**Creating a 3D road network from OSM data**_
 
@@ -128,7 +128,7 @@ _Optional: link to an output file or online result._
 
 
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _I am not using this. I am just doing for practising and elarning new things._
+  _This exercise is relevant to my digital twin because it introduced me to OSM road classification and the limitations of incomplete road attributes. Although I will use BGT polygons instead of buffered OSM lines for shade calculations, OSM pedestrian streets and transport stops will support my pedestrian-importance indicator. The exercise also highlighted the uncertainty introduced by assumed road widths.._
 
 ### Exercise A5: _Using Twinmotion to Visualise Data_
 
@@ -145,7 +145,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _I think my computer CPU/GPU is limited, the software crashed several times while working on it. I tried to close most of the software that running and only have the Twinmotion opened and it is abit smoother, and I could not set high resolution while working on it.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _I am not using this. I am just doing for practising and elarning new things._
+  _Twinmotion demonstrated how realistic visualisation can improve communication with non-technical users. However, the exercise also highlighted hardware and performance limitations. For my digital twin, I prefer CesiumJS because it supports interactive web-based exploration, geospatial services and analytical indicators rather than focusing primarily on photorealistic rendering._
 
 ---
 
@@ -163,11 +163,11 @@ _Optional: [midterm/figures/track-b/08b](https://github.com/peishi1226/3D_DT_Cou
 **Reflection**
 
 - **What did you do?**
-  _I built a small digital twin of Twekkelerveld (Enschede) from open data only, using Python scripts and QGIS. I defined the neighbourhood from the CBS register, joined BAG buildings with 3D BAG heights on pand_id (87.5% matched), modelled gas, electricity and rooftop PV demand per building (1.84 million m³ gas, 12.7 GWh/yr PV potential), derived an 8.5% tree canopy from AHN laser data, and computed distances to bus stops and charging points from OpenStreetMap. Finally, I combined everything into one building table with a provenance class for every column, an opportunity score, a print layout and a 3D view. As an extra, I compared straight-line and network walking distances to bus stops with OSMnx.._
+  _I built a small digital twin of Twekkelerveld (Enschede) from open data only, using Python scripts and QGIS. I defined the neighbourhood from the CBS register, joined BAG buildings with 3D BAG heights on pand_id (87.5% matched), estimated building gas and electricity demand and rooftop PV generation potential, derived an 8.5% tree canopy from AHN laser data, and computed distances to bus stops and charging points from OpenStreetMap. Finally, I combined everything into one building table with a provenance class for every column, an opportunity score, a print layout and a 3D view. As an extra, I compared straight-line and network walking distances to bus stops with OSMnx.._
 - **What did you struggle with, and how did you solve it?**
   _My first walking-distance run gave detours of up to 20×. Checking the OSM map showed that OSMnx's "walk" network leaves out shared foot/cycle paths. With all paths included, the worst detour dropped to about 6× and the buildings outside 400 m fell from 214 to 50. This taught me that a network distance is only as good as the OSM tagging behind it.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _This exercise is highly relevant to my digital twin because both projects integrate multiple open datasets to derive spatial indicators for decision-making. I will reuse the scripted data-processing approach, integration of AHN and 3DBAG, OSM analysis and indicator aggregation. The exercise also highlighted the importance of documenting data provenance, assumptions and uncertainty, particularly when combining measured and modelled information into a priority score._
 
 ### Exercise B2: Sensor data integration
 
@@ -183,6 +183,6 @@ _Optional: link to your code, an output file or an online result._
 - **What did you do?**
   _I built a small sensor-driven digital twin of a measurement location in Enschede. First I set up a project folder with an isolated Python virtual environment (.venv) and installed FastAPI, Uvicorn and HTTPX. Then I explored the RIVM Samen Meten API, which follows the OGC SensorThings model. I learned how a Thing (the measurement box SMC_19460, ID 12324) relates to its Datastreams (temperature, ID 55965) and its Observations (individual timestamped readings). I used query parameters such as $expand, $top and $orderby to get the latest reading. I built a FastAPI backend that fetches the newest observation and serves it through an /api/twin endpoint, plus a web dashboard with a Leaflet map that refreshes the data. Finally, I connected the same app to a different sensor (OHN_tw-5004, Thing 12337, Datastream 56014) by changing only config.json.._
 - **What did you struggle with, and how did you solve it?**
-  _I think the instructions are quite clear and easy to follow. But it still need me sometimes to understand the scripts and what information to put onto the files.._
+  _Although the instructions were clear, I needed additional time to understand the relationships between Things, Datastreams and Observations, as well as how API query parameters retrieve specific measurements. Exploring the API responses and changing the configuration to connect another sensor helped me understand how the backend and dashboard interact._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Very useful. I will use it in my final. ShadeTwin Enschede has a live temperature layer that compares measured street temperatures with modelled shade. It uses the same RIVM SensorThings API from this exercise. I'll reuse the approach of choosing sensors through a config file and flagging readings that are out of date. One limitation: these are outdoor air-temperature sensors, so the comparison is a plausibility check, not a strict validation of shade on the sidewalk._
