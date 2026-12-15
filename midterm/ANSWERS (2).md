@@ -180,7 +180,7 @@ The officer could explore the 3D centre, selects hotspots, inspects shade-hours,
 
 ## 5. Work plan, risks and fallback
 
-**Status.** A first version of the pipeline, API, 3D Tiles and viewer already runs: early tests were needed to decide on the AOI, the AHN version and the corrections above. The remaining weeks prioritise verification, a reliable feature service and demonstration; scenarios are optional.
+**Status.** A first version of the pipeline, API, 3D Tiles and viewer already runs: early tests were needed to decide on the AOI, the AHN version and the corrections above. The remaining weeks prioritise verification, a reliable feature service and demonstration.
 
 | Week | Dates | Tasks | Deliverable |
 | --- | --- | --- | --- |
@@ -193,12 +193,11 @@ The officer could explore the 3D centre, selects hotspots, inspects shade-hours,
 
 | Risk | Fallback |
 | --- | --- |
-| Shadow algorithm wrong in some situations | Compare with UMEP; if needed, use UMEP shadow rasters in the same pipeline. |
-| Few or inactive sensors in the centre (already observed) | Use suitable nearby sensors and KNMI as context; omit local comparison if unavailable. |
-| Leaf-off AHN under-represents crowns | Compare imagery and building-only shade; report crown uncertainty. |
-| 3DBAG outdated or invalid footprints | Flag uncertain heights and footprints; inspect imagery and repair invalid geometries. |
-| pygeoapi or 3D Tiles fail | Keep at least one working feature service; use local Docker and extruded GeoJSON if tiles fail. |
-| Scenario tool not finished | Use precomputed scenarios or omit the optional feature. |
+| Shadow simulation discrepancies | Compare with UMEP; check solar azimuth and grid convergence; use UMEP-generated rasters if necessary. |
+| Leaf-off AHN under-represents summer canopy | Assess crown detection against aerial imagery; compare building-only and building-plus-tree shade; report uncertainty. |
+| Outdated building geometry | Retain AHN-based corrections, inspect uncertain areas and document the March 2025 temporal reference. |
+| Analytical DSM differs from 3D viewer geometry | Prioritise analytical results and explicitly distinguish illustrative viewer shadows from calculated shade indicators. |
+| Priority ranking sensitive to heuristic parameters | Test alternative weights and thresholds; emphasise candidate groups and hotspots rather than exact ranks. |
 
 ## References
 
