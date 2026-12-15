@@ -43,7 +43,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _The tutorial is very clear and easy to follow. However, I find abit difficult to understand the rationale of some values changed suggested in the tutorial especially for those in Step 4. I asked ChatGPT to explain further. For example, TerreSculptor seems like acts differently on the coordinate axes from what I usually known, which it treats Y-axis as vertical dimension instead of Z-axis. Furthermore, this tutorial able to guide me to explore the data deeply, instead of just guiding me on what to click. From here, I could understand more the importance to take note on the pixel size (0.5x0.5m), pixel dimensions (10,000 x 12,500) and map sheet size (5.6.25km) and how to adjust in TerreSculptor. However, I still do not sure why the terrain needs to further scaled to 2m.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I am not using this. I am just doing for practising and elarning new things._
 
 ### Exercise A2: _Making a 2D building plot in QGIS and exporting it to Blender_
 
@@ -61,7 +61,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _The only part I struggled abit is just the Knife Project part, as I am confused on what is expected later. But, I think, as long as there are edges on the Building layers that connected the water layer from inside the building to outside, it should be the correct one._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I am not using this. I am just doing for practising and elarning new things._
 
 ### Exercise A3: _Creating a 3D building in Blender_
 
@@ -78,7 +78,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _I abit struggled with the created the "windows" and the entrance. For the windows part, I did not know how to left the left and right space for the big windows as if I subdivided, the space will be divided into same size. I asked ChatGPT and it suggested to use knife tool to cut by myself. Futhermore, I am having difficulty to build the entrance and put the elemnts together, it always having offset regardless from XYZ direction. I am not sure whether tehre are better way, but I tried to adjusted them for a long time and just make them look attached to each others.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I am not using this. I am just doing for practising and elarning new things._
 
 ### Exercise A4: _**Creating a 3D road network from OSM data**_
 
@@ -128,7 +128,7 @@ _Optional: link to an output file or online result._
 
 
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I am not using this. I am just doing for practising and elarning new things._
 
 ### Exercise A5: _Using Twinmotion to Visualise Data_
 
@@ -145,7 +145,7 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _I think my computer CPU/GPU is limited, the software crashed several times while working on it. I tried to close most of the software that running and only have the Twinmotion opened and it is abit smoother, and I could not set high resolution while working on it.._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Very useful, because ShadeTwin Enschede uses the same data and several of the same steps, so I will reuse methods and lessons directly. My tree extraction (nDSM = DSM − DTM, minus building footprints) is the same as the canopy step here, so I will reuse the two fixes that mattered in this exercise: masking all buildings in a download box larger than my area of interest, buffered by about 1 m so roof overhangs don't become fake "trees", and passing the AHN no-data value as NaN so shade isn't computed on false heights. The threshold test (Q11) showed that canopy cover depends strongly on the height threshold, so I will document my 2.5 m threshold as an assumed value and test 2 and 3 m, and record the AHN flight year, because AHN is flown in winter without leaves and may underestimate summer crowns, which matters directly for shade. I will also keep a provenance class for every indicator (shade-hours are modelled, canopy is derived, sensor temperature is measured, the pedestrian-importance weights are assumed), keep all area-specific values in one config/manifest file, and publish my presentation figures from one figures-of-record file. Finally, the network test showed that OSM tagging (shared foot/cycle paths) changes results a lot, which I need to check when I derive pedestrian routes from OSM.._
+  _I am not using this. I am just doing for practising and elarning new things._
 
 ---
 
