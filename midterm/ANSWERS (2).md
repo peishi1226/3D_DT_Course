@@ -23,9 +23,9 @@
 
 ### 1.1 Your study case
 
-**Study case:** Enschede city centre, approximately **0.9 km²**, from the station square to Oldenzaalsestraat and Van Heekplein / Boulevard 1945. A provisional 150 m buffer includes surrounding shadow-casting objects. Its adequacy will be tested against maximum obstacle height and minimum solar elevation.
+**Study case:** Enschede city centre, approximately **0.9 km²**, from the station square to Oldenzaalsestraat and Van Heekplein / Boulevard 1945. A 150m buffer will be created to include surrounding shadow-casting objects. Its adequacy will be tested against maximum obstacle height and minimum solar elevation.
 
-**Why this area?** The centre contains shops, public transport, pedestrian streets and paved squares, with contrasting shade conditions. Its limited extent supports processing at 0.5 m resolution on a laptop.
+**Why this area?** The centre contains shops, public transport, pedestrian streets and paved squares, with contrasting shade conditions. **0.9 km²** extent supports processing at 0.5 m resolution on a laptop.
 
 ![Study Area Boundary](figures/study_area.png)
 
@@ -50,7 +50,7 @@ Support the municipality of Enschede in prioritising locations for shade-enhanci
 | City-centre entrepreneurs | Shop and terrace owners | A comfortable centre, no lost terrace space | A simple 3D view of missing shade and plans | Low: need a picture, not data | Low–medium |
 | Residents and visitors | People walking in the centre | Shaded routes and places to rest | A simple map | Low | Low |
 
-**Summary of user requirements:** Street-level shade indicators, ranked candidates grouped into named hotspots, surface-type screening, interactive 3D exploration, optional planting scenarios, temperature context and reusable GIS outputs. These are proposed requirements, not confirmed stakeholder consultation results.
+**Summary of user requirements:** Street-level shade indicators, ranked candidates grouped into named hotspots, surface-type screening, interactive 3D exploration, optional planting scenarios, temperature context and reusable GIS outputs. 
 
 **How will you measure these outcomes?**
 
@@ -69,7 +69,7 @@ Indicators follow backward chaining (Cárdenas-León et al., 2026a). **21 July, 
 
 For each time step, S(t) = shaded area / segment area. SH is the trapezoidal integral of S(t) using 13 observations at 30-minute intervals (12 intervals). A segment shaded over half its area throughout the afternoon has SH = 3 h; this is not individual pedestrian exposure duration.
 
-PI is a heuristic, not observed footfall. The provisional PS threshold of 0.9 selects only high-PI segments with SH ≤ 0.6 h. Display shade deficit separately, including low-PI locations, and test alternative weights and thresholds. Polygons below 25 m² remain visible but are provisionally excluded from ranking; assess sensitivity to this rule.
+PI is a heuristic metric, rather than a measure of actual observed foot traffic. Polygons below 25 m² remain visible but are provisionally excluded from ranking; assess sensitivity to this rule.
 
 **Functionalities (traceable to the needs above).**
 
@@ -129,8 +129,6 @@ BGT defines walking surfaces, 3DBAG and AHN describe shadow-casting geometry, OS
 | Canopy and shade plausibility | Inspect crowns against aerial imagery; compare with Klimaateffectatlas only where definitions and times are compatible. |
 | Parameter sensitivity | Test date, buffer, PI weights, hotspot threshold and crown assumptions. |
 | Environmental context | Compare quality-screened, time-matched sensor observations with KNMI; explore associations with shade. |
-
-UMEP and the atlas are comparison models, not independent ground truth. Air temperature cannot directly validate shadow geometry or thermal comfort. Without suitable observed shadows, report verification and sensitivity rather than claim real-world accuracy.
 
 ### 3.3 Flowchart
 
@@ -286,7 +284,7 @@ The officer explores the 3D centre, selects hotspots, inspects shade-hours, cano
 | Week | Dates | Tasks | Deliverable |
 | --- | --- | --- | --- |
 | 1 | 17–21 Dec | LoD sensitivity; reference-day robustness; shadows vs UMEP | Validation numbers (part 1) |
-| 2 | 22 Dec–4 Jan (holiday, lighter) | Canopy checks; priority sensitivity; sensor/atlas comparison if suitable | Validation table |
+| 2 | 22 Dec–4 Jan | Canopy checks; priority sensitivity; sensor/atlas comparison if suitable | Validation table |
 | 3 | 5–11 Jan | Complete core features; optional F7 scenario tool | Scenario tool or precomputed scenarios |
 | 4 | 12–18 Jan | Viewer polish; README with API examples; clean rebuild test | Tag `v0.9` |
 | 5 | 19–22 Jan | Demo video; slides; presentation 22 Jan | Video, slides |
