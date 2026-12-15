@@ -66,6 +66,8 @@ for f in laz_files:
 
 mask_ahn = binary_dilation(mask_ahn, iterations=2)     # close small gaps, add a 1 m margin
 bmask = mask_3dbag | mask_ahn
+with rasterio.open(PROC / 'ahn_buildings.tif', 'w', **(prof | {'dtype': 'uint8', 'nodata': 0})) as dst:
+    dst.write(mask_ahn.astype('uint8'), 1)
 print(f'building mask: 3DBAG {mask_3dbag.mean() * 100:.1f}% of pixels, '
       f'AHN {mask_ahn.mean() * 100:.1f}%, combined {bmask.mean() * 100:.1f}%')
 
