@@ -21,7 +21,7 @@
 | Who are the target audience and stakeholders? | GIS professionals, researchers, municipalities, consultants, developers. |
 | How are outcomes measured? | Data-quality indicators (validity, completeness, height accuracy) in the 3DBAG quality dashboard. |
 
-![LoD Reference](midterm/figures/LoD.jpg)
+![LoD Reference](figures/LoD.jpg)
 
 _Reference: Biljecki et al., 2016._
 
