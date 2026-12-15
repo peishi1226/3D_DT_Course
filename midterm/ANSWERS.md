@@ -14,10 +14,10 @@
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | Open 3D models of all Dutch buildings, generated automatically from BAG footprints and AHN point clouds. |
+| What is the goal of the Digital Twin? | Provide open 3D models of all Dutch buildings, generated automatically from BAG footprints and AHN point clouds. |
 | What questions can it answer? | How tall is a building, what is its roof shape and volume, and where can I download it. |
-| What is positive? | Open (CC BY 4.0), national, several LoDs (1.2, 1.3, 2.2), quality-checked, offered as files and services. |
-| What would you have done differently? | It is a 3D *model*, not a *twin*: no dynamic data and no user question. It lags behind demolition and new construction, and has no trees or street space, which matter for shade. |
+| What is positive? | It is free, covers the whole country, offers a choice of detail and comes with checks. |
+| What would you have done differently? | It is a 3D *model*, not a *twin*, it is a static data. |
 | Who are the target audience and stakeholders? | GIS professionals, researchers, municipalities, consultants, developers. |
 | How are outcomes measured? | Data-quality indicators (validity, completeness, height accuracy) in the 3DBAG quality dashboard. |
 
