@@ -46,11 +46,13 @@ _Reference: Biljecki et al., 2016._
 
 **Study case:** Enschede city centre: a rectangular area of interest (AOI) of around **0.9 km²** from the station square to Oldenzaalsestraat and Van Heekplein / Boulevard 1945. Calculations use the AOI plus a 150 m buffer, so buildings and trees just outside can cast shadow inside.
 
-**Why this area?** It is Enschede's busiest pedestrian area (shops, market, station), so heat affects many people, including elderly visitors and people waiting for buses. It mixes narrow, shaded historic streets with large paved squares without shade. All data is open and current (AHN6, March 2025), and 0.75 km² can be processed at 0.5 m on a laptop.
+**Why this area?** It is Enschede's busiest pedestrian area (shops, market, station), so heat affects many people, including elderly visitors and people waiting for buses, wandering around and spending leisure time. It mixes narrow, shaded streets with trees or buildings and large paved squares without shade. All data is open and current (AHN6, March 2025), and 0.9 km² can be processed at 0.5 m on a laptop.
+
+![Study Area Boundary](figures/study_area.png)
 
 **What is your Digital Twin goal?**
 
-Help the municipality of Enschede decide **where to add street trees or shade structures first** in the centre, by showing how much shade each piece of walkable street gets on hot afternoons, which **places** stand out, how this relates to measured temperatures, and how a proposed tree would change it.
+Provide insights to the municipality of Enschede decide **where to add street trees or shade structures first** in the centre, by showing how much shade each piece of walkable street gets on hot afternoons, which **places** stand out, how this relates to measured temperatures, and how a proposed tree would change it.
 
 **What questions can your Digital Twin answer?**
 
