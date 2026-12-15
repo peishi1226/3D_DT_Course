@@ -8,16 +8,31 @@
 
 ## Preparation: existing Digital Twins
 
-| Question | [3DBAG](https://3dbag.nl) | [Klimaateffectatlas](https://www.klimaateffectatlas.nl) |
-| --- | --- | --- |
-| Goal | Open 3D building models derived from BAG and AHN | Support municipal heat-stress screening |
-| Questions | Building height, roof shape and volume | Felt temperature, shade and distance to cool places |
-| Strength | National coverage, multiple LoDs and quality checks | Comparable national indicators |
-| Improvement | Add dynamic observations and simulations to the static model | Enable local 3D exploration and intervention scenarios |
-| Users | GIS professionals, researchers and municipalities | Climate-adaptation officers, water boards and consultants |
-| Measurements | Completeness, validity and height accuracy | PET classes, shade percentage and distance to coolness |
+### Example 1: 3DBAG viewer
 
-**Lesson:** Combine open 3D geometry with street-level shade indicators, environmental observations and simplified intervention scenarios.
+**Link for access:** https://3dbag.nl
+
+| Question | Answer |
+| --- | --- |
+| What is the goal of the Digital Twin? | Open, up-to-date 3D models of all Dutch buildings, generated automatically from BAG footprints and AHN point clouds. |
+| What questions can it answer? | How tall is a building, what is its roof shape and volume, and where can I download it. |
+| What is positive? | Open (CC BY 4.0), national, several LoDs (1.2, 1.3, 2.2) per building, quality-checked, offered as files and web services. |
+| What would you have done differently? | It is a 3D *model*, not a *twin*: no dynamic data, no user question, and no trees or street space – which matter for shade. |
+| Who are the target audience and stakeholders? | GIS professionals, researchers, municipalities, consultants, developers. |
+| How are outcomes measured? | Data-quality indicators (validity, completeness, height accuracy) in the 3DBAG quality dashboard. |
+
+### Example 2: Klimaateffectatlas – heat maps
+
+**Link for access:** https://www.klimaateffectatlas.nl
+
+| Question | Answer |
+| --- | --- |
+| What is the goal of the Digital Twin? | Help municipalities run climate stress tests, including heat stress. |
+| What questions can it answer? | Where felt temperature (PET) is high on a hot afternoon, what share of each walking/cycling path is shaded, how far the nearest cool place is. |
+| What is positive? | National coverage and a standard method (PET, 12:00–18:00, hot day), so municipalities can compare; clear story maps. |
+| What would you have done differently? | It is 2D and static, the national shade map tends to over-estimate shade (the atlas itself advises local analysis), and it cannot test "what if we plant a tree here?". |
+| Who are the target audience and stakeholders? | Municipal climate-adaptation officers, water boards, provinces, consultants. |
+| How are outcomes measured? | Stress-test indicators (PET classes, % shade, distance to coolness) used in municipal risk dialogues. |
 
 ## 1. Decision Making
 
