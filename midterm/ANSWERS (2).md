@@ -126,14 +126,14 @@ BGT defines walking surfaces, 3DBAG and AHN describe shadow-casting geometry, OS
 
 ### 3.2 How can you process the data?
 
-1. Download, clip to buffered AOI, align rasters at 0.5 m and reproject to RD New (EPSG:28992). Store vectors in PostGIS. Check buffer adequacy using shadow length H/tan(α), where H is obstacle height and α solar elevation (flat-terrain approximation).
-2. Select pedestrian-accessible BGT surfaces. Target approximately 25 m sections; test centreline-based splitting, with original BGT polygons as fallback. Retain surface class and stable IDs.
-3. Compare equivalent 3DBAG and AHN building-part elevations in a common vertical datum, using classified building points where available. Flag differences exceeding a provisional 5 m threshold; inspect imagery and dates before correction. Missing or demolished footprints require separate checks.
-4. Extract potential crowns using nDSM (DSM − DTM) > 2.5 m, building masking and morphological closing. Screen non-tree objects against imagery. Leaf-off data may underestimate crown extent; opaque crowns may overestimate shading. This is approximate geometric shade, not canopy radiative transfer.
-5. Combine terrain, corrected building elevations and canopy heights in a common DSM. Use pvlib solar positions and ground-level ray casting under unobstructed direct sunlight; compute building-only and building-plus-tree shade where feasible. Account for grid orientation relative to solar azimuth.
-6. Calculate S15, SH, CC, PI and PS. Cluster candidates using DBSCAN with documented distance and minimum-size settings; calculate union area and label using nearby street names.
-7. Publish indicators and 3D geometry. Schedule sensor harvesting where suitable air-temperature streams exist. A tree scenario uses an assumed crown diameter, height and opacity, recalculating ΔSH without implying actual planting suitability.
-8. Evaluate the model using the checks below.
+1. Download, clip and reproject data to RD New (EPSG:28992), align rasters at 0.5 m and load vectors into PostGIS.
+2. Select relevant BGT surfaces and divide them using a 25 × 25 m grid, retaining surface classes and IDs.
+3. Compare 3DBAG heights with AHN6 and correct building discrepancies exceeding 5 m.
+4. Extract potential tree crowns using nDSM > 2.5 m, building masking and morphological closing.
+5. Combine terrain, buildings and trees into a model DSM. Simulate ground-level shadows using pvlib solar positions and ray casting.
+6. Calculate S15, SH, CC, PI and PS. Rank segments, cluster hotspots using DBSCAN and assign place names.
+7. Publish indicators and 3D geometry, integrate temperature observations and optionally simulate tree-planting scenarios.
+8. Evaluate model reliability and sensitivity using the methods below.
 
 **Evaluation plan:**
 
