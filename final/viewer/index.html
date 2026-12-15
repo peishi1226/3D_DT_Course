@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8"><title>ShadeTwin Enschede</title>
+  <script src="https://cdn.jsdelivr.net/npm/cesium@1.123.0/Build/Cesium/Cesium.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/cesium@1.123.0/Build/Cesium/Widgets/widgets.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <style>
+    html, body, #cesiumContainer { margin: 0; width: 100%; height: 100%; }
+    #panel { position: absolute; top: 10px; left: 10px; width: 320px; max-height: 90%; overflow: auto;
+             background: rgba(255,255,255,.92); padding: 8px 12px; font: 13px sans-serif; }
+    #rank tr { cursor: pointer; }
+    #rank td, #rank th { padding: 2px 6px; text-align: right; }
+  </style>
+</head>
+<body>
+  <div id="cesiumContainer"></div>
+  <div id="panel">
+    <h3>Top 20 planting candidates</h3>
+    <a id="csv">Download CSV</a>
+    <table id="rank"></table>
+    <h3>Street temperature (sensor)</h3>
+    <p>Click an orange sensor to see its last 48 readings.</p>
+    <canvas id="tchart" height="170"></canvas>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
