@@ -27,18 +27,18 @@
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | Help municipalities run climate stress tests, including heat stress. |
+| What is the goal of the Digital Twin? | The atlas's heat maps support the standard heat stress test that municipalities, water boards and provinces use to find places that are sensitive to heat stress on hot days, and to discuss them with stakeholders. |
 | What questions can it answer? | Where felt temperature (PET) is high on a hot afternoon, how much of each walking/cycling path is shaded, how far the nearest cool place is. |
 | What is positive? | National coverage and a standard method (PET, 12:00–18:00, hot day), so municipalities can compare. |
-| What would you have done differently? | It is 2D and static, the national shade map tends to over-estimate shade (the atlas itself advises local analysis), and it cannot test "what if we plant a tree here?". |
+| What would you have done differently? | It is 2D and static, the national shade map tends to over-estimate shade, and it cannot test "what if we plant a tree here?". |
 | Who are the target audience and stakeholders? | Municipal climate-adaptation officers, water boards, provinces, consultants. |
-| How are outcomes measured? | Stress-test indicators (PET classes, % shade, distance to coolness) used in municipal risk dialogues. |
+| How are outcomes measured? | Stress-test indicators (PET classes, % shade, distance to coolness)  |
 
 **Lesson:** 3DBAG gives open 3D buildings, the atlas a tested indicator framework. My twin combines both at street level, keeps buildings current with the newest AHN, and adds trees, sensors and planting scenarios.
 
 ## 1. Decision Making
 
-### 1.1 Your study case
+### 1.1 My study case
 
 **Study case:** Enschede city centre: a rectangular area of interest (AOI) of around **0.9 km²** from the station square to Oldenzaalsestraat and Van Heekplein / Boulevard 1945. Calculations use the AOI plus a 150 m buffer, so buildings and trees just outside can cast shadow inside.
 
