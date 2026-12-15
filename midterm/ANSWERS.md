@@ -56,7 +56,7 @@ Help the municipality of Enschede decide **where to add street trees or shade st
 
 - Which sidewalks and pedestrian streets get the **least shade between 12:00 and 18:00** on a hot summer day?
 - Which of these lie on **busy pedestrian routes**, and which **places (hotspots)** do they form?
-- Is a candidate **pavement or carriageway**, i.e. can a tree simply be planted there?
+- Is a candidate fall onto **pavement or carriageway**, i.e. can a tree simply be planted there?
 - **What if** we plant a tree at location X: how many shade-hours do nearby segments gain?
 - Do **measured street temperatures** agree with where the model sees hot, unshaded places?
 
