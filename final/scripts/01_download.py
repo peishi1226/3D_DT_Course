@@ -74,7 +74,8 @@ print(f'3DBAG: {len(bld)} building parts')
 
 # ---------- 5. AHN: mosaic + cut DSM and DTM to the same grid ----------
 def mosaic(folder, out_name):
-    tifs = sorted((RAW / 'ahn' / folder).glob('*.tif*'))
+    tifs = sorted(p for p in (RAW / 'ahn' / folder).iterdir()
+                  if p.suffix.lower() in ('.tif', '.tiff'))  # rasters only, not QGIS .aux.xml files
     if not tifs:
         sys.exit(f'No GeoTIFFs in data/raw/ahn/{folder} – download them first (Step 2a).')
     srcs = [rasterio.open(t) for t in tifs]
