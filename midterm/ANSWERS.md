@@ -181,9 +181,9 @@ LoD1.3 captures building-part height differences absent from LoD1.2 while simpli
 
 ### 4.1 UI mockup
 
-![UI mockup of the Digital Twin](figures/ui-mockup.svg)
+![UI mockup of the Digital Twin](figures/ui-mockup.png)
 
-(1) 3D view, segments red (0–1 shade-hours) to blue (5–6), hotspots outlined; (2) pop-up with indicators, surface class, rank and hotspot; (3) time slider 12:00–18:00; (4) top-20 table and hotspot list with download; (5) sensor points (live / inactive) and temperature chart; (6) "Plant a tree" tool.
+This is preliminary interface implemented for a smaller test AOI. The interface includes a 3D viewer, colour-coded shade indicators, interactive segment pop-ups, candidate rankings, hotspot lists, CSV export, a time slider and sensor temperature charts. The final prototype will extend coverage to the full study area, with optional tree-planting scenarios.
 
 ### 4.2 User interaction and expected outcomes
 
@@ -213,6 +213,8 @@ Officers explore the 3D centre, select hotspots, inspect indicators and surface 
 | Outdated building geometry | Retain AHN-based corrections, inspect uncertain areas and document the March 2025 temporal reference. |
 | Analytical DSM differs from 3D viewer geometry | Prioritise analytical results and explicitly distinguish illustrative viewer shadows from calculated shade indicators. |
 | Priority ranking sensitive to heuristic parameters | Test alternative weights and thresholds; emphasise candidate groups and hotspots rather than exact ranks. |
+
+(Words: 2497)
 
 ## References
 
