@@ -184,12 +184,12 @@ The officer could explore the 3D centre, selects hotspots, inspects shade-hours,
 
 | Week | Dates | Tasks | Deliverable |
 | --- | --- | --- | --- |
-| 1 | 17–21 Dec | LoD sensitivity; reference-day robustness; shadows vs UMEP | Validation numbers (part 1) |
-| 2 | 22 Dec–4 Jan | Canopy checks; priority sensitivity; sensor/atlas comparison if suitable | Validation table |
-| 3 | 5–11 Jan | Complete core features; optional F7 scenario tool | Scenario tool or precomputed scenarios |
-| 4 | 12–18 Jan | Viewer polish; README with API examples; clean rebuild test | Tag `v0.9` |
-| 5 | 19–22 Jan | Demo video; slides; presentation 22 Jan | Video, slides |
-| 6 | 23–29 Jan | Final answer sheet, AI section | Tag `v1.0`, submission |
+| 1 | 17–21 Dec | 	Verify shadow simulation against UMEP; check solar azimuth, grid convergence and sensitivity to building representation and reference dates. | Shadow verification and LoD comparison |
+| 2 | 22 Dec–4 Jan | Assess tree extraction against aerial imagery; test priority weights and thresholds; compare shade patterns with Klimaateffectatlas. | Canopy assessment and sensitivity analysis |
+| 3 | 5–11 Jan | Analyse summer 2026 sensor observations against KNMI; improve consistency between analytical geometry and the 3D viewer. | Temperature analysis and refined prototypes |
+| 4 | 12–18 Jan | Test reproducibility, API endpoints and viewer functionality; implement optional tree-planting scenarios if time permits. | Release candidate and technical documentation |
+| 5 | 19–22 Jan | Consolidate verification results; prepare slides, demonstration and video. | Presentation and video (22 Jan) |
+| 6 | 23–29 Jan | Presentation and video (22 Jan) | Tag v1.0 and final submission |
 
 | Risk | Fallback |
 | --- | --- |
