@@ -150,80 +150,17 @@ BGT defines walking surfaces, 3DBAG and AHN describe shadow-casting geometry, OS
 
 ### 3.5 Architecture design
 
-```mermaid
-flowchart LR
-    subgraph S[Data sources – services CONSUMED]
-      P1[PDOK BGT<br/>OGC API – Features]
-      P2[PDOK aerial photo<br/>WMTS]
-      P3[3DBAG<br/>GeoPackage download]
-      P4[AHN6 DSM, DTM, LAZ<br/>download]
-      P5[RIVM Samen Meten<br/>OGC SensorThings API]
-      P6[OSM Overpass API]
-      P7[PDOK Locatieserver]
-      P8[KNMI hourly data]
-      P9[Klimaateffectatlas comparison]
-    end
-    subgraph PR[Processing – Python scripts]
-      PY1[ETL]
-      PY2[Trees + model DSM]
-      PY3[Shadows, indicators,<br/>hotspots]
-      PY4[Scheduled sensor harvest<br/>and KNMI comparison]
-      PY5[Optional tree scenario]
-      QA[Verification and sensitivity]
-    end
-    subgraph ST[Storage]
-      DB[(PostgreSQL / PostGIS)]
-      FS[Shadow time series, rasters,<br/>3D Tiles files]
-    end
-    subgraph SV[Services PROVIDED]
-      OA[pygeoapi – OGC API – Features<br/>sidewalk_shade, hotspots,<br/>buildings, trees, sensors]
-      TT[3D Tiles generation<br/>pg2b3dm]
-    end
-    subgraph UI[User interface]
-      CE[CesiumJS web app<br/>pop-ups, time slider, ranking,<br/>hotspots, sensor chart]
-    end
-    P1 --> PY1
-    P3 --> PY1
-    P6 --> PY1
-    P4 --> PY2
-    P7 --> PY3
-    P5 --> PY4
-    P8 --> PY4
-    P9 --> QA
-    PY3 --> QA
-    FS --> QA
-    DB --> PY2
-    FS --> PY3
-    PY3 --> FS
-    CE -. optional scenario request .-> PY5
-    FS --> PY5
-    PY5 --> DB
-    PY1 --> DB
-    PY2 --> DB
-    PY2 --> FS
-    DB --> PY3 --> DB
-    PY4 --> DB
-    DB --> OA
-    DB --> TT
-    TT --> FS
-    OA --> CE
-    FS --> HTTP[HTTP file hosting]
-    HTTP --> CE
-    P2 --> CE
-    OA -. GeoJSON / CSV / OpenAPI .-> EXT[Other systems:<br/>municipal GIS, dashboards, AI agents]
-```
+![Architecture_design](figures/Architecture_design.png)
 
 **Consumed:** PDOK BGT, aerial imagery and Locatieserver; 3DBAG and AHN downloads; OSM Overpass; RIVM SensorThings and KNMI. Klimaateffectatlas supports comparison.
 
-**Provided:** OGC API – Features via pygeoapi (`sidewalk_shade`, `hotspots`, `buildings`, `trees`, and `sensors` if available), plus an HTTP-served building tileset. Publish example queries, GeoJSON outputs and supported formats. CSV export can be implemented in the viewer. Optional scenario processing is a stretch goal.
+**Provided:** OGC API – Features via pygeoapi (`sidewalk_shade`, `hotspots`, `buildings`, `trees`, and `sensors` if available), plus an HTTP-served building tileset. 
 
-**Why this architecture?** Python separates analysis from service delivery; PostGIS supports querying and reuse. An ArcGIS Online web scene could simplify hosting and visualisation and also supports automation, but this architecture offers greater control over custom processing and open-standard interfaces. Test a clean rebuild and document dependencies, hosting and coordinate transformations.
+**Why this architecture?** Python separates analysis from service delivery; PostGIS supports querying and reuse. An ArcGIS Online web scene could simplify hosting and visualisation and also supports automation, but this architecture offers greater control over custom processing and open-standard interfaces. 
 
 ### 3.6 3D representation – which LoD does the user need?
 
 LoD1.3 captures building-part height differences absent from LoD1.2 while simplifying roofs relative to LoD2.2 (Biljecki et al., 2016). It is a reasonable starting point for ground shade, but roof shape may influence narrow streets. Compare with AHN DSM shadows and assess indicator differences and ranking stability before accepting the simplification.
-
-Use consistent building geometry and approximate crown outlines/heights for analysis and visualisation. Display precomputed shadow layers for the analytical time slider where feasible; distinguish illustrative Cesium shadows from calculated results. LoD2.2 is optional for recognisability; detailed facades are outside scope.
 
 ## 4. Insights
 
@@ -237,7 +174,7 @@ Use consistent building geometry and approximate crown outlines/heights for anal
 
 **How does the user interact with the Digital Twin?**
 
-The officer explores the 3D centre, selects hotspots, inspects shade-hours, canopy, PI and surface classes, and exports candidates or queries the API. A time slider explains changing shade; sensor charts and tree scenarios are optional extensions.
+The officer could explore the 3D centre, selects hotspots, inspects shade-hours, canopy, PI and surface classes, and exports candidates or queries the API. A time slider explains changing shade; sensor charts and tree scenarios are optional extensions.
 
 **Expected outcomes:** Ranked shade-deficit locations for further municipal investigation, a shareable 3D view, documented model limitations and reusable geospatial services. The prototype combines periodic geometry updates, dynamic solar simulation and environmental observations where available. Actual planting requires checks on utilities, rooting space, accessibility, ownership and maintenance.
 
