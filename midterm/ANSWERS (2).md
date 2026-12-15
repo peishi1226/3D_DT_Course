@@ -132,43 +132,7 @@ BGT defines walking surfaces, 3DBAG and AHN describe shadow-casting geometry, OS
 
 ### 3.3 Flowchart
 
-```mermaid
-flowchart TD
-    subgraph IN[Input data]
-      A1[BGT walkable surfaces<br/>PDOK OGC API]
-      A2[3DBAG LoD1.3<br/>GeoPackage]
-      A3[AHN6 DSM / DTM<br/>+ point cloud]
-      A4[OSM pedestrian streets,<br/>stops, station]
-      A5[Samen Meten sensors<br/>SensorThings API]
-      A6[KNMI Twenthe]
-    end
-    A1 --> B1[Clip to AOI + 150 m, EPSG:28992,<br/>load into PostGIS]
-    A2 --> B1
-    A3 --> B1
-    A4 --> B1
-    B1 --> C1[Select and segment<br/>walkable surfaces]
-    B1 --> C2[Trees from AHN6: nDSM > 2.5 m,<br/>building mask, crown closing]
-    B1 --> C3[LoD1.3 geometry,<br/>AHN consistency checks]
-    C2 --> D1[Model DSM 0.5 m]
-    C3 --> D1
-    D1 --> E1[Shadow casting<br/>21 July, 12:00–18:00, every 30 min]
-    E1 --> F1[Per segment:<br/>S15, SH, CC]
-    C1 --> F1
-    F1 --> G1[PI, priority score, rank]
-    G1 --> G2[Hotspots<br/>clustering + street names]
-    G2 --> H1[(PostGIS results)]
-    A5 --> S1[Hourly harvest<br/>+ quality control]
-    S1 --> H1
-    C3 --> T1[3D Tiles<br/>pg2b3dm]
-    H1 --> I1[pygeoapi<br/>OGC API – Features]
-    I1 --> J1[CesiumJS web viewer]
-    T1 --> J1
-    J1 --> K1{Verification and sensitivity:<br/>UMEP, LoD, canopy, atlas}
-    A6 --> S2[Temperature context]
-    S1 --> S2
-    S2 --> H1
-    K1 -->|large differences| E1
-```
+![Flowchart](figures/Flowchart.png)
 
 ### 3.4 Methods and tools
 
