@@ -38,11 +38,11 @@
 
 ## 1. Decision Making
 
-### 1.1 My study case
+### 1.1 Your study case
 
 **Study case:** Enschede city centre: a rectangular area of interest (AOI) of around **0.9 km²** from the station square to Oldenzaalsestraat and Van Heekplein / Boulevard 1945. Calculations use the AOI plus a 150 m buffer, so buildings and trees just outside can cast shadow inside.
 
-**Why this area?** It is Enschede's busiest pedestrian area (shops, market, station), so heat affects many people, including elderly visitors and people waiting for buses, wandering around and spending leisure time. It mixes narrow, shaded streets with trees or buildings and large paved squares without shade. All data is open and current (AHN6, March 2025), and 0.9 km² can be processed at 0.5 m on a laptop.
+**Why this area?** It is Enschede's busiest pedestrian area (shops, market, station), so heat affects many people: shoppers, elderly visitors, people waiting for buses and people spending leisure time outdoors. It mixes narrow, shaded streets with trees or buildings and large paved squares without shade. All data is open and current (AHN6, March 2025), and 0.9 km² can be processed at 0.5 m on a laptop.
 
 ![Study Area Boundary](figures/study_area.png)
 
